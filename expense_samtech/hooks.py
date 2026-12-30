@@ -43,7 +43,7 @@ app_license = "mit"
 # page_js = {"page" : "public/js/file.js"}
 
 # include js in doctype views
-# doctype_js = {"doctype" : "public/js/doctype.js"}
+doctype_js = {"Journal Entry": "public/js/journal_entry.js"}
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
@@ -83,7 +83,8 @@ app_license = "mit"
 # ------------
 
 # before_install = "expense_samtech.install.before_install"
-# after_install = "expense_samtech.install.after_install"
+after_install = "expense_samtech.install.make_custom_fields"
+after_migrate = "expense_samtech.install.make_custom_fields"
 
 # Uninstallation
 # ------------
@@ -137,13 +138,12 @@ app_license = "mit"
 # ---------------
 # Hook on document methods and events
 
-# doc_events = {
-# 	"*": {
-# 		"on_update": "method",
-# 		"on_cancel": "method",
-# 		"on_trash": "method"
-# 	}
-# }
+doc_events = {
+	"Journal Entry": {
+		"on_submit": "expense_samtech.journal_entry.on_submit",
+		"on_cancel": "expense_samtech.journal_entry.on_cancel",
+	}
+}
 
 # Scheduled Tasks
 # ---------------

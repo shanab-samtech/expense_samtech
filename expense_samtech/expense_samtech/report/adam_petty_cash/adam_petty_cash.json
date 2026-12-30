@@ -1,0 +1,54 @@
+{
+ "add_total_row": 0,
+ "add_translate_data": 0,
+ "columns": [],
+ "creation": "2026-12-30 14:44:31.238502",
+ "disable_prepared_report_automation": 0,
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "doctype_to_sync": [],
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "json": "{\"filters\":[[\"Expense Entry Account\",\"department\",\"like\",\"%adam%\",false],[\"Expense Entry\",\"posting_date\",\"Between\",[\"2026-05-01\",\"2026-05-31\"],false],[\"Expense Entry\",\"docstatus\",\"like\",\"%1%\",false]],\"fields\":[[\"name\",\"Expense Entry\"],[\"posting_date\",\"Expense Entry\"],[\"amount\",\"Expense Entry Account\"],[\"remark\",\"Expense Entry Account\"],[\"department\",\"Expense Entry Account\"],[\"cost_center\",\"Expense Entry Account\"]],\"order_by\":\"`tabExpense Entry`.`modified` desc\",\"add_totals_row\":true,\"page_length\":2500,\"column_widths\":{\"name\":120,\"posting_date\":120,\"Expense Entry Account:amount\":120,\"Expense Entry Account:remark\":287,\"Expense Entry Account:department\":120,\"Expense Entry Account:cost_center\":120},\"group_by\":null}",
+ "letter_head": "Company Letterhead - Grey",
+ "modified": "2026-12-30 15:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Expense Samtech",
+ "name": "ADAM PETTY CASH",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "Expense Entry",
+ "report_name": "ADAM PETTY CASH",
+ "report_type": "Report Builder",
+ "roles": [
+  {
+   "doctype": "Has Role",
+   "idx": 1,
+   "role": "External Auditor"
+  },
+  {
+   "doctype": "Has Role",
+   "idx": 2,
+   "role": "Archi Procurement Manager"
+  },
+  {
+   "doctype": "Has Role",
+   "idx": 3,
+   "role": "Purchase Manager"
+  },
+  {
+   "doctype": "Has Role",
+   "idx": 4,
+   "role": "Accounts User"
+  },
+  {
+   "doctype": "Has Role",
+   "idx": 5,
+   "role": "System Manager"
+  }
+ ],
+ "snapshot_report": 0,
+ "timeout": 0
+}
